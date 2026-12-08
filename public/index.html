@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>North Nyakach Comrades Caucus</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <img class="logo" src="/nncc.jpg" alt="NNCC logo">
+      <h1>North Nyakach Comrades Caucus</h1>
+      <p>Student-led. Non-partisan. United.</p>
+      <p class="count" hidden><strong id="count"></strong> registered members</p>
+      <a class="btn" href="#join">Join us</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section>
+      <h2>About us</h2>
+      <p>North Nyakach Comrades Caucus (NNCC) is a student-led, non-partisan platform bringing together students from tertiary institutions across North Nyakach. The caucus seeks to promote unity, leadership, networking, mentorship, academic excellence, social responsibility and collective advocacy among comrades.</p>
+      <p>It provides an inclusive space where students can connect, share ideas, identify opportunities, address common challenges and contribute meaningfully to the social and economic development of North Nyakach.</p>
+    </section>
+    <section id="join">
+      <h2>Join the caucus</h2>
+      <div id="success" class="card success" hidden>
+        <p class="ok" id="success-message" role="status"></p>
+        <p>Your member ID is <strong id="member-id"></strong></p>
+        <p><a class="btn" id="download">Download membership form</a></p>
+        <p><small>Download it now. The link works for 1 hour.</small></p>
+      </div>
+      <form class="card">
+        <label>Full name <input name="fullName" required maxlength="100" autocomplete="name"></label>
+        <label>Email <input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+        <label>Phone <input name="phone" type="tel" required placeholder="0712345678" autocomplete="tel"></label>
+        <label>Institution <input name="institution" required maxlength="150"></label>
+        <label>Course <input name="course" required maxlength="150"></label>
+        <label>Year of study
+          <select name="yearOfStudy" required>
+            <option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+          </select>
+        </label>
+        <label>Home village or location <input name="location" required maxlength="100"></label>
+        <label class="check"><input type="checkbox" name="consent" required> I agree that NNCC may keep these details and contact me about caucus activities.</label>
+        <button class="btn">Register</button>
+        <p class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>North Nyakach Comrades Caucus</footer>
+  <script src="/logo.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

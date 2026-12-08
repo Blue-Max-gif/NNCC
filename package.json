@@ -1,0 +1,14 @@
+{
+  "name": "nncc",
+  "version": "2.0.0",
+  "description": "North Nyakach Comrades Caucus membership site",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.0",
+    "pdfkit": "^0.17.0"
+  }
+}

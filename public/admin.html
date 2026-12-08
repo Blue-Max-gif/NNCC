@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Admin | NNCC</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="wrap wide">
+    <div class="brand">
+      <img class="logo" src="/nncc.jpg" alt="NNCC logo">
+      <h2>NNCC Admin</h2>
+    </div>
+    <form id="login" class="card" hidden>
+      <label>Username <input name="username" required autocomplete="username"></label>
+      <label>Password <input name="password" type="password" required autocomplete="current-password"></label>
+      <button class="btn">Log in</button>
+      <p class="status bad" role="status"></p>
+    </form>
+    <section id="panel" hidden>
+      <p><strong id="count"></strong></p>
+      <p><a class="btn" href="/api/admin/members.pdf">Download PDF</a> <button id="logout" class="btn plain">Log out</button></p>
+      <label>Search <input id="search" type="search" placeholder="Name, member ID, phone…"></label>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Member ID</th><th>Full name</th><th>Phone</th><th>Email</th><th>Institution</th><th>Course</th><th>Year</th><th>Location</th><th>Registered</th><th>Actions</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <dialog id="editor">
+      <form>
+        <h2>Edit <span id="editing-id"></span></h2>
+        <label>Full name <input name="fullName" required maxlength="100"></label>
+        <label>Email <input name="email" type="email" required maxlength="120"></label>
+        <label>Phone <input name="phone" type="tel" required></label>
+        <label>Institution <input name="institution" required maxlength="150"></label>
+        <label>Course <input name="course" required maxlength="150"></label>
+        <label>Year of study
+          <select name="yearOfStudy" required><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+        </label>
+        <label>Home village or location <input name="location" required maxlength="100"></label>
+        <button class="btn">Save changes</button>
+        <button type="button" id="cancel" class="btn plain">Cancel</button>
+        <p class="status bad" role="status"></p>
+      </form>
+    </dialog>
+  </main>
+  <script src="/logo.js"></script>
+  <script src="/admin.js"></script>
+</body>
+</html>
